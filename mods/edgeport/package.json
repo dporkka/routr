@@ -30,9 +30,9 @@
   },
   "dependencies": {
     "@routr/common": "^2.13.13",
-    "ajv": "^6.12.6",
+    "ajv": "^6.14.0",
     "fp-ts": "^2.11.8",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "toml": "^3.0.0"
   },
   "gitHead": "1c613398eed29e7be0c931dd2296dc95c8da9607"
